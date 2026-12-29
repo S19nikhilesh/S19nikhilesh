@@ -67,8 +67,8 @@ LLM cost estimation and optimization tool — estimates API spend and shows savi
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=S19nikhilesh&show_icons=true&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=S19nikhilesh&layout=compact&theme=dark&hide_border=true)
+![Stats](https://github-stats-extended.vercel.app/api?username=S19nikhilesh&show_icons=true&theme=dark&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=S19nikhilesh&layout=compact&theme=dark&hide_border=true)
 
 ---
 
